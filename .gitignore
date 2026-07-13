@@ -6,5 +6,5 @@ __pycache__/
 .DS_Store
 .env
 .env.*
-.idea/
 .vscode/
+.idea/
