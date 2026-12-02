@@ -19,4 +19,4 @@ options = HandLandmarkerOptions(
     result_callback=print_result)
 with HandLandmarker.create_from_options(options) as landmarker:
   # The landmarker is initialized. Use it here.
-  # ...
+  # ..

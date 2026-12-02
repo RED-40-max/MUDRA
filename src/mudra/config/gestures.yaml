@@ -1,0 +1,24 @@
+# MUDRA V0.1 gesture map.
+# Commands are sent only after OS control is enabled from the preview window.
+
+gestures:
+  PINCH_STARTED: LEFT_MOUSE_DOWN
+  PINCH_ENDED: LEFT_MOUSE_UP
+  OPEN_HAND_DETECTED: NO_ACTION
+
+settings:
+  # Faster start, stickier release.
+  confirmation_frames: 2
+  release_confirmation_frames: 4
+  pinch_activation_threshold: 0.32
+  pinch_release_threshold: 0.50
+  # Fingertip-to-knuckle distance divided by hand scale.
+  open_hand_extension_threshold: 0.85
+  # Keep a pinch alive through brief tracking dropouts.
+  lost_hand_grace_frames: 10
+  # Physical hand after mirror correction: right, left, or any.
+  control_hand: right
+  # Map index fingertip camera XY onto the screen while OS control is on.
+  move_cursor: true
+  cursor_smoothing: 0.35
+  cursor_margin: 0.12
